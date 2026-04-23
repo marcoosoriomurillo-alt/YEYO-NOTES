@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+      padding: 0;
+        box-sizing: border-box;
+        }
+
+        :root {
+          --yeyo-violet: #6C63FF;
+            --yeyo-pink: #FF6584;
+              --yeyo-dark: #1A1A2E;
+                --yeyo-mid: #252540;
+                  --yeyo-light: #F4F3FF;
+                    --yeyo-gray: #6B7280;
+                      --yeyo-border: #E5E3FF;
+                        --white: #FFFFFF;
+                          --black: #1C1C1E;
+                          }
+
+                          body {
+                            font-family: 'Inter', sans-serif;
+                              background-color: var(--yeyo-dark);
+                                color: var(--white);
+                                  min-height: 100vh;
+                                    overflow-x: hidden;
+                                    }
+
+                                    #root {
+                                      min-height: 100vh;
+                                        display: flex;
+                                          flex-direction: column;
+                                          }
+
+                                          /* Scrollbar */
+                                          ::-webkit-scrollbar { width: 4px; }
+                                          ::-webkit-scrollbar-track { background: transparent; }
+                                          ::-webkit-scrollbar-thumb { background: var(--yeyo-violet); border-radius: 4px; }
+
+                                          /* Utilidades */
+                                          .yeyo-card {
+                                            background: var(--yeyo-mid);
+                                              border-radius: 12px;
+                                                border: 1px solid var(--yeyo-border)22;
+                                                  padding: 16px;
+                                                  }
+
+                                                  .yeyo-btn {
+                                                    background: var(--yeyo-violet);
+                                                      color: white;
+                                                        border: none;
+                                                          border-radius: 8px;
+                                                            padding: 12px 24px;
+                                                              font-family: 'Inter', sans-serif;
+                                                                font-size: 15px;
+                                                                  font-weight: 600;
+                                                                    cursor: pointer;
+                                                                      transition: all 0.2s ease;
+                                                                        width: 100%;
+                                                                        }
+
+                                                                        .yeyo-btn:hover {
+                                                                          background: #5a52e0;
+                                                                            transform: translateY(-1px);
+                                                                            }
+
+                                                                            .yeyo-btn:active {
+                                                                              transform: translateY(0);
+                                                                              }
+
+                                                                              .yeyo-btn-ghost {
+                                                                                background: transparent;
+                                                                                  color: var(--yeyo-violet);
+                                                                                    border: 1.5px solid var(--yeyo-violet);
+                                                                                      border-radius: 8px;
+                                                                                        padding: 12px 24px;
+                                                                                          font-family: 'Inter', sans-serif;
+                                                                                            font-size: 15px;
+                                                                                              font-weight: 600;
+                                                                                                cursor: pointer;
+                                                                                                  transition: all 0.2s ease;
+                                                                                                    width: 100%;
+                                                                                                    }
+
+                                                                                                    .yeyo-input {
+                                                                                                      background: var(--yeyo-dark);
+                                                                                                        border: 1.5px solid var(--yeyo-border)44;
+                                                                                                          border-radius: 8px;
+                                                                                                            padding: 12px 16px;
+                                                                                                              color: var(--white);
+                                                                                                                font-family: 'Inter', sans-serif;
+                                                                                                                  font-size: 15px;
+                                                                                                                    width: 100%;
+                                                                                                                      outline: none;
+                                                                                                                        transition: border 0.2s;
+                                                                                                                        }
+
+                                                                                                                        .yeyo-input:focus {
+                                                                                                                          border-color: var(--yeyo-violet);
+                                                                                                                          }
+
+                                                                                                                          .yeyo-input::placeholder {
+                                                                                                                            color: var(--yeyo-gray);
+                                                                                                                            }
+}
